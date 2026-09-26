@@ -29,6 +29,11 @@ theme = 'maverick'
     name = "Posts"
     url = "/posts/"
     weight = -200
+  [[menu.main]]
+    identifier = "disciplinas"
+    name = "Disciplinas"
+    url = "/disciplinas/"
+    weight = -150
 
 [markup]
   [markup.goldmark.renderer]
