@@ -21,3 +21,13 @@
   for = "/politica-de-privacidade"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/termos-de-servico/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/termos-de-servico"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
